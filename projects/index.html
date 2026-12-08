@@ -270,6 +270,30 @@
       display: none !important;
     }
 
+    .project-card[data-project-id="archboard"] .project-img-wrapper {
+      background: #f8fafc;
+    }
+
+    .project-card[data-project-id="archboard"] .project-img {
+      object-fit: contain;
+      padding: 10px;
+    }
+
+    .project-card[data-project-id="open-keypool"] .project-img {
+      object-fit: cover;
+    }
+
+    .empty-state {
+      grid-column: 1 / -1;
+      padding: 36px;
+      border: 1px dashed var(--border);
+      border-radius: 20px;
+      color: var(--muted);
+      text-align: center;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.82rem;
+    }
+
     /* Projects Grid Styles */
     .grid {
       display: grid;
@@ -430,7 +454,7 @@
     <div class="hero-head">
       <span class="eyebrow">/projects</span>
       <h1>Featured Work</h1>
-      <p class="lede">Explore my library of static webpages, interactive applications, and open source repositories.</p>
+      <p class="lede">A focused selection of products, tools, and interfaces I have built.</p>
       <div class="hero-actions">
         <div class="search-wrapper">
           <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
@@ -439,101 +463,8 @@
       </div>
     </div>
 
-    <main class="grid" id="project-list">
-      <!-- To dynamically or manually add projects, just duplicate this block -->
-      
-      <!-- Static Web Page Project -->
-      <a href="photoarranger/SinglePageLayout.html" class="project-card">
-        <div class="project-img-wrapper">
-          <!-- Replace src with your relative screenshot path -->
-          <img src="photoarranger/SinglePageLayout.png" alt="Project Screenshot" class="project-img" />
-        </div>
-        <div class="project-content">
-          <div class="project-header">
-            <h2 class="project-title">Photo Arranger</h2>
-            <span class="tool-badge">Static UI</span>
-          </div>
-          <p class="project-desc">A Simple Images Collage Maker for Professional and Printing Use. Single Page Layout with Description and Title Design.</p>
-          <span class="project-link-label">
-            Single Page Layout
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </span>
-        </div>
-      </a>
-
-      
-      <a href="photoarranger/MultiPageLayout.html" class="project-card">
-        <div class="project-img-wrapper">
-          <!-- Replace src with your relative screenshot path -->
-          <img src="photoarranger/MultiPageLayout.png" alt="Project Screenshot" class="project-img" />
-        </div>
-        <div class="project-content">
-          <div class="project-header">
-            <h2 class="project-title">Photo Arranger</h2>
-            <span class="tool-badge">Static UI</span>
-          </div>
-          <p class="project-desc">A Simple Images Collage Maker for Professional and Printing Use. Multi Page Design which support wide area of printing paper sizes and arrangment options.</p>
-          <span class="project-link-label">
-            Multi Page Layout
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </span>
-        </div>
-      </a>
-
-      <!-- Hosted/External Repository Project -->
-      <!-- We pass the repository url into the query parameter for redirect.html -->
-      <a href="redirect.html?url=https://github.com/tusharneje-07/filebrowser" class="project-card">
-        <div class="project-img-wrapper">
-          <img src="fileserver/fileserver.png" alt="Project Screenshot" class="project-img" />
-        </div>
-        <div class="project-content">
-          <div class="project-header">
-            <h2 class="project-title">File Browser</h2>
-            <span class="tool-badge">Code / Repo / Setup</span>
-          </div>
-          <p class="project-desc">Filebrowser lets you browse, preview, and upload local files directly from your browser sidepanel.</p>
-          <span class="project-link-label">
-            View on GitHub
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-          </span>
-        </div>
-      </a>
-
-      <a href="redirect.html?url=https://github.com/f4ah6o/agent-limits" class="project-card">
-        <div class="project-img-wrapper">
-          <img src="agent-limit/agent-limit.png" alt="Agent Limit Screenshot" class="project-img" />
-        </div>
-        <div class="project-content">
-          <div class="project-header">
-            <h2 class="project-title">Agent Limit</h2>
-            <span class="tool-badge">CLI / Rust / AI Tool</span>
-          </div>
-          <p class="project-desc">agent-limits reports Claude Code, Codex, and OpenCode Go usage limits directly in your terminal with customizable views, bar graphs, and caching.</p>
-          <span class="project-link-label">
-            View on GitHub
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-          </span>
-        </div>
-      </a>
-
-      <a href="open-keypool/index.html" class="project-card">
-        <div class="project-img-wrapper" style="background: rgba(55, 117, 169, 0.08); display: flex; align-items: center; justify-content: center; padding: 2rem;">
-          <img src="open-keypool/open-keypool.svg" alt="open-keypool PyPI Logo" class="project-img" style="object-fit: contain; max-height: 120px;" />
-        </div>
-        <div class="project-content">
-          <div class="project-header">
-            <h2 class="project-title">Open KeyPool</h2>
-            <span class="tool-badge">Python / PyPI / Rate-Limit Pool</span>
-          </div>
-          <p class="project-desc">Minimal Python library for pooling and rotating API keys to avoid HTTP 429 rate-limit errors with Doppler support, LRU/Round-Robin rotation, and thread safety.</p>
-          <span class="project-link-label">
-            View Documentation
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </span>
-        </div>
-      </a>
-
-      <!-- You can add more project cards here following the templates -->
+    <main class="grid" id="project-list" aria-live="polite">
+      <div class="empty-state">Loading featured projects...</div>
     </main>
   </div>
 
@@ -555,24 +486,110 @@
       applyTheme(html.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
     });
 
+    const projectList = document.getElementById('project-list');
     const searchInput = document.getElementById('project-search');
-    const projectCards = document.querySelectorAll('.project-card');
+    const projectOrder = ['archboard', 'open-keypool'];
+    let projectCards = [];
 
-    searchInput.addEventListener('input', (e) => {
-      const query = e.target.value.toLowerCase().trim();
-      
+    function escapeHtml(value) {
+      return String(value ?? '').replace(/[&<>"']/g, character => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#039;'
+      }[character]));
+    }
+
+    function resolveAsset(path) {
+      return path ? `../${path}` : '';
+    }
+
+    function resolveProjectLink(project) {
+      if (project.live_url) {
+        return project.live_url.startsWith('projects/')
+          ? project.live_url.slice('projects/'.length)
+          : project.live_url;
+      }
+      return project.github_url || '#';
+    }
+
+    function renderProjects(projects) {
+      const sortedProjects = projectOrder
+        .map(projectId => projects.find(project => project.id === projectId))
+        .filter(Boolean);
+
+      projectList.innerHTML = sortedProjects.map((project, index) => {
+        const accent = project.color_accent || '#f59e0b';
+        const href = resolveProjectLink(project);
+        const external = /^https?:\/\//.test(href);
+        const tags = (project.tech_stack || []).slice(0, 3).map(tech =>
+          `<span style="padding:4px 8px;border-radius:999px;font-size:0.66rem;background:rgba(255,255,255,0.06);color:var(--muted);border:1px solid var(--border)">${escapeHtml(tech)}</span>`
+        ).join('');
+        const image = project.cover
+          ? `<img src="${escapeHtml(resolveAsset(project.cover))}" alt="${escapeHtml(project.title)} screenshot" class="project-img" loading="${index < 2 ? 'eager' : 'lazy'}" />`
+          : `<div class="img-placeholder">${escapeHtml(project.category || 'project')}</div>`;
+        const callToAction = project.live_url
+          ? (project.id === 'open-keypool' ? 'View Documentation' : 'View Live Demo')
+          : 'View on GitHub';
+
+        return `
+          <a href="${escapeHtml(href)}"${external ? ' target="_blank" rel="noopener noreferrer"' : ''} class="project-card" data-project-id="${escapeHtml(project.id)}" data-search="${escapeHtml([project.title, project.tag, project.description, ...(project.tech_stack || [])].join(' '))}">
+            <div class="project-img-wrapper" style="--project-accent:${escapeHtml(accent)}">
+              ${image}
+            </div>
+            <div class="project-content">
+              <div class="project-header">
+                <h2 class="project-title">${escapeHtml(project.short_title || project.title)}</h2>
+                <span class="tool-badge">${escapeHtml(project.category || 'project')}</span>
+              </div>
+              <p class="project-desc">${escapeHtml(project.tag || project.description)}</p>
+              <div style="display:flex;flex-wrap:wrap;gap:5px;margin-bottom:16px">${tags}</div>
+              <span class="project-link-label">
+                ${callToAction}
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </span>
+            </div>
+          </a>`;
+      }).join('');
+
+      projectList.insertAdjacentHTML('beforeend', `
+        <a href="photoarranger/SinglePageLayout.html" class="project-card" data-project-id="snapgrid" data-search="SnapGrid photo arrangement PDF layout editor">
+          <div class="project-img-wrapper">
+            <img src="../assets/projects/snapgrid/01.png" alt="SnapGrid screenshot" class="project-img" loading="eager" />
+          </div>
+          <div class="project-content">
+            <div class="project-header">
+              <h2 class="project-title">SnapGrid</h2>
+              <span class="tool-badge">Photo Arrangement Tool</span>
+            </div>
+            <p class="project-desc">A web-based photo arrangement tool for editing images and exporting professional PDF layouts.</p>
+            <span class="project-link-label">
+              Open SnapGrid
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </span>
+          </div>
+        </a>`);
+
+      projectCards = [...document.querySelectorAll('.project-card')];
+      filterProjects(searchInput.value);
+    }
+
+    function filterProjects(value) {
+      const query = value.toLowerCase().trim();
       projectCards.forEach(card => {
-        const title = card.querySelector('.project-title')?.textContent.toLowerCase() || '';
-        const desc = card.querySelector('.project-desc')?.textContent.toLowerCase() || '';
-        const badge = card.querySelector('.tool-badge')?.textContent.toLowerCase() || '';
-        
-        if (title.includes(query) || desc.includes(query) || badge.includes(query)) {
-          card.classList.remove('hidden');
-        } else {
-          card.classList.add('hidden');
-        }
+        const searchableText = `${card.dataset.search || ''} ${card.textContent}`.toLowerCase();
+        card.classList.toggle('hidden', Boolean(query) && !searchableText.includes(query));
       });
-    });
+    }
+
+    searchInput.addEventListener('input', event => filterProjects(event.target.value));
+
+    fetch('../data/projects.json')
+      .then(response => {
+        if (!response.ok) throw new Error(`Unable to load projects (${response.status})`);
+        return response.json();
+      })
+      .then(renderProjects)
+      .catch(error => {
+        projectList.innerHTML = `<div class="empty-state">${escapeHtml(error.message)}</div>`;
+      });
   </script>
 </body>
 </html>

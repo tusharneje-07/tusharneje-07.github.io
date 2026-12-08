@@ -1,5 +1,63 @@
 [
   {
+    "id": "archboard",
+    "title": "Archboard – System Architecture Diagram Editor",
+    "short_title": "Archboard",
+    "tag": "Agent-first diagramming for technical architecture, presentation, and export.",
+    "description": "Archboard is an agent-first browser application for creating, editing, presenting, and exporting system architecture diagrams. It gives engineers, teams, and coding agents a dense but controllable canvas with React Flow interactions, configurable nodes and connections, 21 built-in themes, local project persistence, JSON import/export, PNG/SVG export, presentation mode, and an MCP endpoint for validating and rendering diagram artifacts.",
+    "tech_stack": ["React", "TypeScript", "Vite", "React Flow", "Zustand", "MCP", "DOMPurify", "html-to-image"],
+    "screenshots": [
+      "assets/projects/archboard/01.png"
+    ],
+    "cover": "assets/projects/archboard/01.png",
+    "github_url": "https://github.com/tusharneje-07/archboard",
+    "linkedin_post": null,
+    "live_url": "https://archboard-iota.vercel.app/",
+    "featured": false,
+    "category": "web",
+    "color_accent": "#38bdf8"
+  },
+  {
+    "id": "open-keypool",
+    "title": "Open KeyPool – API Key Rotation & Rate Limit Library",
+    "short_title": "Open KeyPool",
+    "tag": "Minimal Python library for pooling and rotating API keys with Async, Provider Presets & Cloud Secrets support.",
+    "description": "Minimal Python library for pooling and rotating API keys to avoid HTTP 429 rate-limit errors. Features AsyncKeyPool, provider presets (Groq, OpenAI, Gemini, Together), high-level pool.call(), Doppler/AWS/GCP loaders, round-robin or LRU rotation, and automatic rate-limit cooldowns.",
+    "tech_stack": ["Python", "PyPI", "AsyncIO", "Doppler", "AWS Secrets", "GCP Secrets", "API Key Pool"],
+    "screenshots": [
+      "assets/projects/open-keypool/01.png"
+    ],
+    "cover": "assets/projects/open-keypool/01.png",
+    "github_url": "https://github.com/tusharneje-07/open-keypool",
+    "linkedin_post": null,
+    "live_url": "projects/open-keypool/index.html",
+    "featured": false,
+    "category": "tools",
+    "color_accent": "#3775a9"
+  },
+  {
+    "id": "respirex",
+    "title": "RespireX – AI-Powered Lung Disease Detection",
+    "short_title": "RespireX",
+    "tag": "AI-driven early detection for accessible lung healthcare.",
+    "description": "RespireX is an AI-powered healthcare platform designed to detect lung diseases from chest X-ray images quickly and accurately. The system uses deep learning models to analyze X-rays and identify potential abnormalities, enabling early diagnosis and reducing reliance on expensive diagnostic methods such as CT scans and biopsies. It features an interactive dashboard that allows doctors and patients to upload X-rays, view AI-generated predictions, and access visual insights.",
+    "tech_stack": ["Python", "Deep Learning", "Django", "React.js", "HTML", "CSS", "JavaScript"],
+    "screenshots": [
+      "assets/projects/respirex/01.jpg",
+      "assets/projects/respirex/02.jpg",
+      "assets/projects/respirex/03.jpg",
+      "assets/projects/respirex/04.jpg",
+      "assets/projects/respirex/05.jpg"
+    ],
+    "cover": "assets/projects/respirex/01.jpg",
+    "github_url": "https://github.com/tusharneje-07/RespireX",
+    "linkedin_post": "https://www.linkedin.com/posts/tushar-neje_thegreatninjahack-hackathon-ai-activity-7312002454584201216-HJAg",
+    "live_url": null,
+    "featured": false,
+    "category": "ai",
+    "color_accent": "#ef4444"
+  },
+  {
     "id": "acadx-erp",
     "title": "ACADX – Enterprise Resource Planning System",
     "short_title": "ACADX ERP",
@@ -32,36 +90,6 @@
     "featured": false,
     "category": "web",
     "color_accent": "#3b82f6"
-  },
-  {
-    "id": "synedra-ai",
-    "title": "Synedra AI",
-    "short_title": "Synedra AI",
-    "tag": "Where ideas debate, decisions evolve.",
-    "description": "Synedra AI is an agentic multi-AI marketing strategy system that autonomously debates, decides, and executes end-to-end marketing strategies. Instead of relying on a single AI model, it uses a council of specialized agents (such as Trend, Brand, Risk, Engagement, and CMO agents) that analyze trends, evaluate risks, and generate platform-specific content strategies. The system employs structured debate and reasoning between agents to reach strategic decisions and continuously improves through a feedback loop using real engagement analytics.",
-    "tech_stack": ["Python", "Flask", "HTML", "CSS", "JavaScript", "Tailwind CSS", "Groq API", "Llama-3.3-70B-Versatile"],
-    "screenshots": [
-      "assets/projects/synedra-ai/01.png",
-      "assets/projects/synedra-ai/02.png",
-      "assets/projects/synedra-ai/03.png",
-      "assets/projects/synedra-ai/04.png",
-      "assets/projects/synedra-ai/05.png",
-      "assets/projects/synedra-ai/06.png",
-      "assets/projects/synedra-ai/07.png",
-      "assets/projects/synedra-ai/08.png",
-      "assets/projects/synedra-ai/09.png",
-      "assets/projects/synedra-ai/10.png",
-      "assets/projects/synedra-ai/11.png",
-      "assets/projects/synedra-ai/12.png",
-      "assets/projects/synedra-ai/13.png"
-    ],
-    "cover": "assets/projects/synedra-ai/01.png",
-    "github_url": "https://github.com/tusharneje-07/synedra-ai",
-    "linkedin_post": "https://www.linkedin.com/posts/tushar-neje_hackfusion-internationalhackathon-ieee-activity-7428368634575659008-dbHf",
-    "live_url": null,
-    "featured": false,
-    "category": "ai",
-    "color_accent": "#8b5cf6"
   },
   {
     "id": "replate",
@@ -100,54 +128,34 @@
     "color_accent": "#22c55e"
   },
   {
-    "id": "nyayasearch",
-    "title": "NyayaSearch – Discover Indian Law with AI Precision",
-    "short_title": "NyayaSearch",
-    "tag": "Discover Indian Law with AI Precision.",
-    "description": "NyayaSearch is an AI-powered legal search platform designed to help lawyers, law students, and researchers efficiently discover Indian legal information. The system enables advanced search of legal resources using filters such as keywords, court names, and dates, while also providing a live legal news feed for staying updated with recent developments. Powered by large language models, the platform improves legal research by delivering more accurate and context-aware results through an intuitive web interface.",
-    "tech_stack": ["React.js", "TypeScript", "Python", "Django", "Google Gemini LLM", "HTML", "CSS", "JavaScript"],
+    "id": "synedra-ai",
+    "title": "Synedra AI",
+    "short_title": "Synedra AI",
+    "tag": "Where ideas debate, decisions evolve.",
+    "description": "Synedra AI is an agentic multi-AI marketing strategy system that autonomously debates, decides, and executes end-to-end marketing strategies. Instead of relying on a single AI model, it uses a council of specialized agents (such as Trend, Brand, Risk, Engagement, and CMO agents) that analyze trends, evaluate risks, and generate platform-specific content strategies. The system employs structured debate and reasoning between agents to reach strategic decisions and continuously improves through a feedback loop using real engagement analytics.",
+    "tech_stack": ["Python", "Flask", "HTML", "CSS", "JavaScript", "Tailwind CSS", "Groq API", "Llama-3.3-70B-Versatile"],
     "screenshots": [
-      "assets/projects/nyayasearch/01.png",
-      "assets/projects/nyayasearch/02.png",
-      "assets/projects/nyayasearch/03.png",
-      "assets/projects/nyayasearch/04.png",
-      "assets/projects/nyayasearch/05.png",
-      "assets/projects/nyayasearch/06.png",
-      "assets/projects/nyayasearch/07.png",
-      "assets/projects/nyayasearch/08.png",
-      "assets/projects/nyayasearch/09.png",
-      "assets/projects/nyayasearch/10.png",
-      "assets/projects/nyayasearch/11.png"
+      "assets/projects/synedra-ai/01.png",
+      "assets/projects/synedra-ai/02.png",
+      "assets/projects/synedra-ai/03.png",
+      "assets/projects/synedra-ai/04.png",
+      "assets/projects/synedra-ai/05.png",
+      "assets/projects/synedra-ai/06.png",
+      "assets/projects/synedra-ai/07.png",
+      "assets/projects/synedra-ai/08.png",
+      "assets/projects/synedra-ai/09.png",
+      "assets/projects/synedra-ai/10.png",
+      "assets/projects/synedra-ai/11.png",
+      "assets/projects/synedra-ai/12.png",
+      "assets/projects/synedra-ai/13.png"
     ],
-    "cover": "assets/projects/nyayasearch/01.png",
-    "github_url": "https://github.com/tusharneje-07/NyayaSearch",
-    "linkedin_post": "https://www.linkedin.com/posts/tushar-neje_hackoverflow2025-hackathonexperience-aiforlawyers-activity-7310896466200293376-LfOE",
+    "cover": "assets/projects/synedra-ai/01.png",
+    "github_url": "https://github.com/tusharneje-07/synedra-ai",
+    "linkedin_post": "https://www.linkedin.com/posts/tushar-neje_hackfusion-internationalhackathon-ieee-activity-7428368634575659008-dbHf",
     "live_url": null,
     "featured": false,
     "category": "ai",
-    "color_accent": "#f59e0b"
-  },
-  {
-    "id": "respirex",
-    "title": "RespireX – AI-Powered Lung Disease Detection",
-    "short_title": "RespireX",
-    "tag": "AI-driven early detection for accessible lung healthcare.",
-    "description": "RespireX is an AI-powered healthcare platform designed to detect lung diseases from chest X-ray images quickly and accurately. The system uses deep learning models to analyze X-rays and identify potential abnormalities, enabling early diagnosis and reducing reliance on expensive diagnostic methods such as CT scans and biopsies. It features an interactive dashboard that allows doctors and patients to upload X-rays, view AI-generated predictions, and access visual insights.",
-    "tech_stack": ["Python", "Deep Learning", "Django", "React.js", "HTML", "CSS", "JavaScript"],
-    "screenshots": [
-      "assets/projects/respirex/01.jpg",
-      "assets/projects/respirex/02.jpg",
-      "assets/projects/respirex/03.jpg",
-      "assets/projects/respirex/04.jpg",
-      "assets/projects/respirex/05.jpg"
-    ],
-    "cover": "assets/projects/respirex/01.jpg",
-    "github_url": "https://github.com/tusharneje-07/RespireX",
-    "linkedin_post": "https://www.linkedin.com/posts/tushar-neje_thegreatninjahack-hackathon-ai-activity-7312002454584201216-HJAg",
-    "live_url": null,
-    "featured": false,
-    "category": "ai",
-    "color_accent": "#ef4444"
+    "color_accent": "#8b5cf6"
   },
   {
     "id": "smartplate",
@@ -179,6 +187,34 @@
     "color_accent": "#f97316"
   },
   {
+    "id": "nyayasearch",
+    "title": "NyayaSearch – Discover Indian Law with AI Precision",
+    "short_title": "NyayaSearch",
+    "tag": "Discover Indian Law with AI Precision.",
+    "description": "NyayaSearch is an AI-powered legal search platform designed to help lawyers, law students, and researchers efficiently discover Indian legal information. The system enables advanced search of legal resources using filters such as keywords, court names, and dates, while also providing a live legal news feed for staying updated with recent developments. Powered by large language models, the platform improves legal research by delivering more accurate and context-aware results through an intuitive web interface.",
+    "tech_stack": ["React.js", "TypeScript", "Python", "Django", "Google Gemini LLM", "HTML", "CSS", "JavaScript"],
+    "screenshots": [
+      "assets/projects/nyayasearch/01.png",
+      "assets/projects/nyayasearch/02.png",
+      "assets/projects/nyayasearch/03.png",
+      "assets/projects/nyayasearch/04.png",
+      "assets/projects/nyayasearch/05.png",
+      "assets/projects/nyayasearch/06.png",
+      "assets/projects/nyayasearch/07.png",
+      "assets/projects/nyayasearch/08.png",
+      "assets/projects/nyayasearch/09.png",
+      "assets/projects/nyayasearch/10.png",
+      "assets/projects/nyayasearch/11.png"
+    ],
+    "cover": "assets/projects/nyayasearch/01.png",
+    "github_url": "https://github.com/tusharneje-07/NyayaSearch",
+    "linkedin_post": "https://www.linkedin.com/posts/tushar-neje_hackoverflow2025-hackathonexperience-aiforlawyers-activity-7310896466200293376-LfOE",
+    "live_url": null,
+    "featured": false,
+    "category": "ai",
+    "color_accent": "#f59e0b"
+  },
+  {
     "id": "metashield",
     "title": "Meta-Shield – AI-Powered Sensitive Document Classification",
     "short_title": "Meta-Shield",
@@ -195,62 +231,16 @@
     "color_accent": "#06b6d4"
   },
   {
-    "id": "nexus",
-    "title": "Nexus – AI-Powered Git Commit Assistant",
-    "short_title": "Nexus",
-    "tag": "AI-powered commit generation for smarter developer workflows.",
-    "description": "Nexus is a terminal-native AI-powered developer assistant that converts natural language descriptions of code changes into structured Conventional Git commit messages. It can automatically analyze staged, unstaged, and untracked git diffs through @auto mode to generate accurate commit messages without manual formatting. Designed to be safe and non-intrusive — Nexus never executes commands automatically.",
-    "tech_stack": ["Node.js", "TypeScript", "React (Ink TUI)", "OpenAI API", "Groq API", "Anthropic API", "xAI API", "NVIDIA AI APIs"],
-    "screenshots": [],
-    "cover": null,
-    "github_url": "https://github.com/tusharneje-07/nexus-helper",
-    "linkedin_post": null,
-    "live_url": null,
-    "featured": false,
-    "category": "tools",
-    "color_accent": "#64748b"
-  },
-  {
-    "id": "redactum",
-    "title": "Redactum – AI-Powered Writing Enhancement Toolkit",
-    "short_title": "Redactum",
-    "tag": "AI-powered text refinement with intelligent tone and quality control.",
-    "description": "Redactum is an AI-powered writing enhancement toolkit designed to refine and improve text through intelligent grammar correction, tone adjustment, and structural optimization. Available as a terminal CLI application, a web interface, and a lightweight Go-based CLI. Supports 10 tone variations and integrates with multiple AI providers.",
-    "tech_stack": ["TypeScript", "React (Ink CLI)", "Node.js", "Go", "Python", "Flask", "HTML", "Tailwind CSS", "OpenAI API", "Groq API", "Anthropic API", "Ollama"],
-    "screenshots": [],
-    "cover": null,
-    "github_url": "https://github.com/tusharneje-07/redactum",
-    "linkedin_post": null,
-    "live_url": null,
-    "featured": false,
-    "category": "tools",
-    "color_accent": "#a855f7"
-  },
-  {
-    "id": "opencode-agent",
-    "title": "OpenCode Chat Interaction – AI Gateway",
-    "short_title": "OpenCode Gateway",
-    "tag": "AI gateway tool for multi-agent development and LLM communication.",
-    "description": "An AI gateway that enables Python applications to interact with AI models through a Node.js gateway server while mirroring the TypeScript @opencode-ai/sdk API. Provides both a low-level Python SDK for direct session control and a high-level agent framework with persistent memory, conversation history, and multi-agent support.",
-    "tech_stack": ["Node.js", "Express.js", "Python", "REST API", "SQLite", "OpenCode SDK", "HTTP/JSON", "JavaScript"],
-    "screenshots": [],
-    "cover": null,
-    "github_url": "https://github.com/tusharneje-07/opencode-agent-communication",
-    "linkedin_post": null,
-    "live_url": null,
-    "featured": false,
-    "category": "tools",
-    "color_accent": "#10b981"
-  },
-  {
     "id": "orgcanvas",
     "title": "OrgCanvas – Organization Chart Maker",
     "short_title": "OrgCanvas",
     "tag": "Interactive organizational hierarchy visualization from Excel data.",
     "description": "A Flask-based web application that allows users to create, edit, and visualize organizational hierarchies using Excel data. Supports Excel import/export, live editing, and automatic validation to prevent circular references. Features interactive chart with zoom/pan, collapsible nodes, drag-and-drop reassignment, and department-based color coding.",
     "tech_stack": ["Python", "Flask", "HTML5", "CSS3", "Vanilla JavaScript", "openpyxl", "Pillow", "ReportLab"],
-    "screenshots": [],
-    "cover": null,
+    "screenshots": [
+      "assets/projects/orgcanvas/01.png"
+    ],
+    "cover": "assets/projects/orgcanvas/01.png",
     "github_url": "https://github.com/tusharneje-07/orgcanvas",
     "linkedin_post": null,
     "live_url": null,
@@ -265,11 +255,13 @@
     "tag": "Drag, drop, and arrange photos into PDF layouts.",
     "description": "A web-based photo arrangement tool that allows users to organize, edit, and export photo collections into professionally formatted PDF layouts. Provides an intuitive drag-and-drop interface, built-in image editor with cropping, rotation, and color adjustments, real-time PDF preview, customizable paper sizes, and watermarking support.",
     "tech_stack": ["HTML5", "CSS3", "JavaScript ES6", "Bootstrap 5", "PDF-lib.js", "Canvas API"],
-    "screenshots": [],
-    "cover": null,
+    "screenshots": [
+      "assets/projects/snapgrid/01.png"
+    ],
+    "cover": "assets/projects/snapgrid/01.png",
     "github_url": "https://github.com/tusharneje-07/SnapGrid",
     "linkedin_post": null,
-    "live_url": null,
+    "live_url": "projects/photoarranger/SinglePageLayout.html",
     "featured": false,
     "category": "web",
     "color_accent": "#ec4899"
@@ -291,23 +283,5 @@
     "featured": false,
     "category": "tools",
     "color_accent": "#f59e0b"
-  },
-  {
-    "id": "open-keypool",
-    "title": "Open KeyPool – API Key Rotation & Rate Limit Library",
-    "short_title": "Open KeyPool",
-    "tag": "Minimal Python library for pooling and rotating API keys with Async, Provider Presets & Cloud Secrets support.",
-    "description": "Minimal Python library for pooling and rotating API keys to avoid HTTP 429 rate-limit errors. Features AsyncKeyPool, provider presets (Groq, OpenAI, Gemini, Together), high-level pool.call(), Doppler/AWS/GCP loaders, round-robin or LRU rotation, and automatic rate-limit cooldowns.",
-    "tech_stack": ["Python", "PyPI", "AsyncIO", "Doppler", "AWS Secrets", "GCP Secrets", "API Key Pool"],
-    "screenshots": [
-      "projects/open-keypool/open-keypool.svg"
-    ],
-    "cover": "projects/open-keypool/open-keypool.svg",
-    "github_url": "https://github.com/tusharneje-07/open-keypool",
-    "linkedin_post": null,
-    "live_url": "projects/open-keypool/index.html",
-    "featured": false,
-    "category": "tools",
-    "color_accent": "#3775a9"
   }
 ]
