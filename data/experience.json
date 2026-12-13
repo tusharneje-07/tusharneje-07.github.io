@@ -6,12 +6,13 @@
       "field": "Computer Engineering",
       "institution": "Vishwakarma Institute of Information Technology (VIIT)",
       "location": "Kondhawa (Bk), Pune",
-      "period": "2024 – Present",
+      "period": "2024 – Present · Expected graduation: June 2027",
       "year_start": 2024,
       "year_end": null,
       "status": "pursuing",
       "score": "9.1 CGPA",
-      "description": "Pursuing B.Tech in Computer Engineering. Active in hackathon culture, research publication, and student leadership."
+      "description": "Pursuing B.Tech in Computer Engineering. Active in hackathon culture, research publication, and student leadership.",
+      "expected_graduation": "June 2027"
     },
     {
       "id": "edu-dkte-poly",
@@ -24,7 +25,7 @@
       "year_end": 2024,
       "status": "completed",
       "score": "94.00% Aggregate",
-      "score_detail": "91.11% (SY) & 97.06% (TY)",
+      "score_detail": "Semester 5: 91.15% & Semester 6: 97.06%",
       "description": "Graduated with distinction. Held the highest student leadership position (General Secretary) in final year."
     },
     {
@@ -44,53 +45,48 @@
   "professional": [
     {
       "id": "exp-ttmf",
-      "role": "Product Operations Volunteering (Part-Time)",
+      "role": "Product Operations Volunteering",
       "organization": "The Tann Mann Foundation",
-      "location": "Banglore (Remote)",
-      "type": "internship",
+      "location": "Bengaluru (Remote)",
+      "type": "volunteering",
       "period": "Jun 2025 - Mar 2026",
       "year_start": 2025,
       "year_end": 2026,
-      "description": "Contributing to product operations for a startup, supporting product development and user engagement initiatives.",
+      "description": "Contributed to product operations through dashboard development, reporting, user feedback analysis and workflow improvements.",
       "highlights": [
-        "Built dashboards and reports to track product metrics and support data-driven decision making",  
-        "Analyzed user feedback and optimized workflows to improve product features and overall execution"
-
+        "Developed dashboards and reports to support product operations",
+        "Analysed user feedback and identified workflow improvements"
       ]
     },
-
     {
       "id": "exp-svl",
       "role": "Full Stack Web Development Intern",
       "organization": "SVL Automations",
       "location": "Kolhapur",
       "type": "internship",
-      "period": "July 2022",
+      "period": "June – July 2022",
       "year_start": 2022,
       "year_end": 2022,
-      "description": "Completed a full-stack web development internship, gaining hands-on experience with web technologies and production workflows.",
+      "description": "Developed and maintained web applications using PHP and MySQL during a full-stack web development internship.",
       "highlights": [
-        "Developed and deployed full-stack web features",
-        "Worked with real production codebase",
-        "Gained exposure to industry workflows and client requirements"
+        "Developed and maintained web applications using PHP and MySQL"
       ]
     }
   ],
   "leadership": [
     {
       "id": "lead-president-viit",
-      "role": "President",
-      "organization": "Hackathons VIT",
+      "role": "Chairperson",
+      "organization": "Hackathon VIIT",
       "location": "Pune",
       "type": "leadership",
-      "period": "2025 – Present",
+      "period": "Academic Year 2025–26",
       "year_start": 2025,
-      "year_end": null,
-      "description": "Leading the hackathon organizing body at VIIT Pune, responsible for organizing large-scale national-level hackathon events.",
+      "year_end": 2026,
+      "description": "Served as Chairperson of Hackathon VIIT for the academic year 2025–26, coordinating technical events, hackathons, workshops, organizing teams and industry collaborations.",
       "highlights": [
-        "Leading end-to-end hackathon event planning and execution",
-        "Managing a cross-functional organizing team",
-        "Coordinating with sponsors, mentors, and participants"
+        "Coordinated technical events, hackathons and workshops",
+        "Worked with organizing teams and industry collaborators"
       ]
     },
     {

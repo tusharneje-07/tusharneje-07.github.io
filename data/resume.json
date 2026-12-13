@@ -2,10 +2,11 @@
   "personal": {
     "name": "Tushar Neje",
     "name_short": "Tushar",
-    "title": "Full-Stack Developer & AI Builder",
-    "tagline": "Diligent • Committed • Consistent",
-    "bio": "I'm a Computer Engineering student at VIIT Pune, building AI-powered systems and full-stack platforms. I care deeply about clean architecture, purposeful UI, and systems that actually solve problems. From ERP platforms to legal AI search to lung disease detection — I build things that matter.",
-    "bio_extended": "Polytechnic graduate with 94% aggregate (DKTE, Ichalkaranji) and currently pursuing B.Tech at Vishwakarma Institute of Information Technology, Pune. I've led student councils, organized hackathons, and shipped production systems across healthcare, legal, agriculture, and education domains. My stack centers on Python, Django, React, and AI/ML integration — with a growing interest in system design and developer tooling.",
+    "title": "Software Developer | Applied AI & Automation",
+    "tagline": "Understand. Build. Improve.",
+    "bio": "I'm a final-year Computer Engineering student at VIIT Pune with a project-driven approach to software development. I enjoy understanding problems, exploring possible solutions and combining technologies to build functional software products.",
+    "bio_secondary": "My interests include agentic coding, applied AI, workflow automation and Python backend development. I use AI coding tools to accelerate development while focusing on requirement analysis, experimentation, testing and continuous improvement.",
+    "bio_extended": "My technical journey has been shaped by personal projects, open-source development, hackathons and academic research. Beyond software development, I have experience in student leadership, technical event management and product operations. I enjoy exploring new technologies and understanding how they can be applied to solve real-world problems.",
     "location": "Pune, India",
     "location_secondary": "Ichalkaranji, Maharashtra, India",
     "email": "nejetushar07@gmail.com",
@@ -65,9 +66,9 @@
     "maps_url": "https://www.google.com/maps/place/Pune,+Maharashtra/@18.5038344,73.7098091,49018m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3bc2bf2e67461101:0x828d43bf9d9ee343!8m2!3d18.5246091!4d73.8786239!16zL20vMDE1eTJx!5m1!1e1?entry=ttu&g_ep=EgoyMDI2MDMxMS4wIKXMDSoASAFQAw%3D%3D",
     "hero_cipher": {
       "lines": [
-        "I'm a full-stack developer.",
-        "I build AI-powered products.",
-        "I design clean, scalable systems."
+        "I build practical software products.",
+        "I explore AI and automation.",
+        "I turn requirements into working solutions."
       ],
       "charset": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789@#$%&*+-_",
       "timings": {
@@ -81,283 +82,253 @@
   "skills": {
     "categories": [
       {
-        "id": "languages",
-        "label": "Languages",
+        "id": "core-capabilities",
+        "label": "Core Capabilities",
         "icon": "code",
         "skills": [
           {
-            "name": "Python",
-            "proficiency": 90,
-            "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
+            "name": "Requirement Analysis"
           },
           {
-            "name": "JavaScript",
-            "proficiency": 85,
-            "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+            "name": "Solution Planning"
           },
           {
-            "name": "TypeScript",
-            "proficiency": 75,
-            "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg"
-          },
-          {
-            "name": "HTML5",
-            "proficiency": 90,
-            "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
-          },
-          {
-            "name": "CSS3",
-            "proficiency": 85,
-            "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"
-          },
-          {
-            "name": "C",
-            "proficiency": 70,
-            "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg"
-          },
-          {
-            "name": "C++",
-            "proficiency": 65,
-            "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg"
-          },
-          {
-            "name": "Java",
-            "proficiency": 60,
-            "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"
-          },
-          {
-            "name": "PHP",
-            "proficiency": 60,
-            "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg"
-          },
-          {
-            "name": "VB.NET",
-            "proficiency": 55,
-            "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dot-net/dot-net-original.svg"
+            "name": "Rapid Prototyping"
           }
         ]
       },
       {
-        "id": "frameworks",
-        "label": "Frameworks & Libraries",
-        "icon": "layers",
+        "id": "development-approach",
+        "label": "Development Approach",
+        "icon": "code",
         "skills": [
           {
+            "name": "Agentic Coding"
+          },
+          {
+            "name": "AI-Assisted Development"
+          },
+          {
+            "name": "Prompt Engineering"
+          },
+          {
+            "name": "Testing & Debugging"
+          }
+        ]
+      },
+      {
+        "id": "application-development",
+        "label": "Application Development",
+        "icon": "code",
+        "skills": [
+          {
+            "name": "Software Product Development"
+          },
+          {
+            "name": "API Integration"
+          },
+          {
+            "name": "Workflow Automation"
+          }
+        ]
+      },
+      {
+        "id": "ai-ml-exposure",
+        "label": "AI & ML Exposure",
+        "icon": "code",
+        "skills": [
+          {
+            "name": "LLM Integration"
+          },
+          {
+            "name": "AI Workflows"
+          },
+          {
+            "name": "Model Integration"
+          },
+          {
+            "name": "Computer Vision",
+            "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg"
+          },
+          {
+            "name": "Scikit-learn",
+            "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg"
+          },
+          {
+            "name": "MCP"
+          }
+        ]
+      },
+      {
+        "id": "backend-technologies",
+        "label": "Backend Technologies",
+        "icon": "code",
+        "skills": [
+          {
+            "name": "Python",
+            "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
+          },
+          {
             "name": "Django",
-            "proficiency": 90,
             "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg"
           },
           {
-            "name": "FastAPI",
-            "proficiency": 80,
-            "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg"
-          },
-          {
             "name": "Flask",
-            "proficiency": 75,
             "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg"
           },
           {
-            "name": "React.js",
-            "proficiency": 80,
+            "name": "FastAPI",
+            "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg"
+          },
+          {
+            "name": "REST API Development & Integration"
+          }
+        ]
+      },
+      {
+        "id": "frontend-technologies",
+        "label": "Frontend Technologies",
+        "icon": "code",
+        "skills": [
+          {
+            "name": "React",
             "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"
           },
           {
+            "name": "TypeScript",
+            "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg"
+          },
+          {
+            "name": "JavaScript",
+            "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+          },
+          {
+            "name": "HTML",
+            "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+          },
+          {
+            "name": "CSS",
+            "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"
+          },
+          {
             "name": "Tailwind CSS",
-            "proficiency": 90,
             "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg"
-          },
-          {
-            "name": "Bootstrap",
-            "proficiency": 80,
-            "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg"
-          },
-          {
-            "name": "Tkinter",
-            "proficiency": 65,
-            "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
           }
         ]
       },
       {
         "id": "databases",
         "label": "Databases",
-        "icon": "database",
+        "icon": "code",
         "skills": [
           {
             "name": "MySQL",
-            "proficiency": 85,
             "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"
           },
           {
-            "name": "MariaDB",
-            "proficiency": 80,
-            "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mariadb/mariadb-original.svg"
-          },
-          {
             "name": "SQLite",
-            "proficiency": 80,
             "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg"
           },
           {
             "name": "PostgreSQL",
-            "proficiency": 60,
             "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg"
           }
         ]
       },
       {
-        "id": "ai-ml",
-        "label": "AI / ML",
-        "icon": "cpu",
+        "id": "development-tools",
+        "label": "Development Tools",
+        "icon": "code",
         "skills": [
           {
-            "name": "AI/ML Model Integration",
-            "proficiency": 80,
-            "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg"
+            "name": "Linux",
+            "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg"
           },
           {
-            "name": "LLM Integration",
-            "proficiency": 85,
-            "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg"
+            "name": "OpenCode"
           },
           {
-            "name": "Computer Vision",
-            "proficiency": 75,
-            "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg"
-          },
-          {
-            "name": "Deep Learning (Keras/TF)",
-            "proficiency": 70,
-            "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg"
-          },
-          {
-            "name": "Scikit-Learn",
-            "proficiency": 75,
-            "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg"
-          },
-          {
-            "name": "Pandas / NumPy",
-            "proficiency": 80,
-            "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg"
-          },
-          {
-            "name": "Prompt Engineering",
-            "proficiency": 85,
-            "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg"
-          }
-        ]
-      },
-      {
-        "id": "tools-devops",
-        "label": "Tools & DevOps",
-        "icon": "tool",
-        "skills": [
-          {
-            "name": "Git / GitHub",
-            "proficiency": 90,
+            "name": "Git",
             "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"
           },
           {
-            "name": "REST API Development",
-            "proficiency": 85,
-            "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg"
+            "name": "GitHub",
+            "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg"
           },
           {
-            "name": "Docker (Basics)",
-            "proficiency": 55,
-            "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg"
+            "name": "Zed"
           },
           {
             "name": "Postman",
-            "proficiency": 80,
             "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg"
-          },
-          {
-            "name": "VS Code",
-            "proficiency": 90,
-            "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg"
           }
         ]
       },
       {
-        "id": "concepts",
-        "label": "Concepts & Practices",
-        "icon": "book-open",
+        "id": "additional-exposure",
+        "label": "Additional Exposure",
+        "icon": "code",
         "skills": [
           {
-            "name": "Full-Stack Web Architecture",
-            "proficiency": 85,
-            "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg"
+            "name": "C",
+            "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg"
           },
           {
-            "name": "System Design & Architecture Planning",
-            "proficiency": 75,
-            "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-original.svg"
+            "name": "C++",
+            "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg"
           },
           {
-            "name": "ERP System Development",
-            "proficiency": 80,
-            "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg"
+            "name": "Java",
+            "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"
           },
           {
-            "name": "UI/UX Development",
-            "proficiency": 80,
-            "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg"
+            "name": "PHP",
+            "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg"
           },
           {
-            "name": "Database Design",
-            "proficiency": 80,
-            "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"
+            "name": "VB.NET",
+            "icon_url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/visualstudio/visualstudio-plain.svg"
           },
           {
-            "name": "Feature Planning",
-            "proficiency": 85,
-            "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg"
-          },
-          {
-            "name": "API Testing & Debugging",
-            "proficiency": 80,
-            "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg"
-          },
-          {
-            "name": "Requirement Analysis",
-            "proficiency": 80,
-            "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/notion/notion-original.svg"
+            "name": "Docker (Basics)",
+            "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg"
           }
         ]
-      }
-    ],
-    "competitive_coding": [
-      {
-        "platform": "HackerRank",
-        "url": "https://www.hackerrank.com/profile/nejetushar07",
-        "label": "HackerRank"
       },
       {
-        "platform": "CodeChef",
-        "url": "https://www.codechef.com/users/nejetushar07",
-        "label": "CodeChef"
+        "id": "technical-concepts",
+        "label": "Technical Concepts & Exposure",
+        "icon": "code",
+        "skills": [
+          {
+            "name": "Database Design"
+          },
+          {
+            "name": "Authentication (JWT/OAuth)"
+          },
+          {
+            "name": "MVC Architecture"
+          }
+        ]
       },
       {
-        "platform": "HackerEarth",
-        "url": "https://www.hackerearth.com/@nejetushar07",
-        "label": "HackerEarth"
-      },
-      {
-        "platform": "LeetCode",
-        "url": "https://leetcode.com/u/tusharneje/",
-        "label": "LeetCode"
+        "id": "currently-learning",
+        "label": "Currently Learning",
+        "icon": "code",
+        "skills": [
+          {
+            "name": "System Design"
+          }
+        ]
       }
     ]
   },
   "projects": [
     {
       "id": "acadx-erp",
-      "title": "ACADX – Enterprise Resource Planning System",
+      "title": "ACADX — Academic ERP System",
       "short_title": "ACADX ERP",
-      "tag": "Seamless access to your enterprise's potential.",
-      "description": "ACADX is an academic ERP system designed for Schools, Colleges, and Polytechnic institutions to manage attendance, academic scores, and administrative workflows efficiently. It provides modules for attendance tracking, MSBTE-compatible score management, and digital NOC processing, along with AI-powered reports and export features. The system improves transparency, reduces administrative workload, and enables seamless collaboration among students, faculty, HODs, and staff through a responsive web platform.",
+      "description": "A modular academic ERP system developed using Django and MySQL for educational institutions. It integrates attendance management, academic score processing, digital NOC workflows, role-based access and administrative reporting to simplify institutional operations.",
       "tech_stack": [
         "Python",
         "Django 5.0",
@@ -399,14 +370,14 @@
       "live_url": null,
       "featured": true,
       "category": "web",
-      "color_accent": "#3b82f6"
+      "color_accent": "#3b82f6",
+      "capability": "Requirement analysis and workflow automation."
     },
     {
       "id": "synedra-ai",
       "title": "Synedra AI",
       "short_title": "Synedra AI",
-      "tag": "Where ideas debate, decisions evolve.",
-      "description": "Synedra AI is an agentic multi-AI marketing strategy system that autonomously debates, decides, and executes end-to-end marketing strategies. Instead of relying on a single AI model, it uses a council of specialized agents (such as Trend, Brand, Risk, Engagement, and CMO agents) that analyze trends, evaluate risks, and generate platform-specific content strategies. The system employs structured debate and reasoning between agents to reach strategic decisions and continuously improves through a feedback loop using real engagement analytics.",
+      "description": "An experimental multi-agent marketing strategy application that uses specialized AI agents to analyse trends, evaluate risks, assess brand suitability and generate marketing strategies through structured discussions.",
       "tech_stack": [
         "Python",
         "Flask",
@@ -438,14 +409,14 @@
       "live_url": null,
       "featured": true,
       "category": "ai",
-      "color_accent": "#8b5cf6"
+      "color_accent": "#8b5cf6",
+      "capability": "Experimentation with multi-agent workflows."
     },
     {
       "id": "replate",
-      "title": "RePlate – AI-Driven Smart Surplus Food Redistribution",
+      "title": "RePlate — Surplus Food Marketplace",
       "short_title": "RePlate",
-      "tag": "Connecting surplus food to consumers while reducing carbon emissions and food waste.",
-      "description": "RePlate is an AI-powered marketplace platform that connects restaurants, bakeries, and grocery stores with nearby consumers to redistribute surplus food before it expires. The system uses AI-driven demand forecasting, smart dynamic pricing, and location-based discovery to recommend discounted surplus food to users. If items remain unsold, the platform intelligently redirects them to nearby NGOs with optimized pickup routes, reducing food waste and improving food accessibility.",
+      "description": "A surplus food marketplace designed to connect food businesses with nearby consumers. The application explores dynamic pricing, location-based discovery and redistribution of unsold food to NGOs through a digital platform.",
       "tech_stack": [
         "React.js",
         "TypeScript",
@@ -485,7 +456,8 @@
       "live_url": null,
       "featured": true,
       "category": "ai",
-      "color_accent": "#22c55e"
+      "color_accent": "#22c55e",
+      "capability": "Software prototyping and business problem-solving."
     }
   ],
   "experience": {
@@ -496,11 +468,13 @@
         "field": "Computer Engineering",
         "institution": "Vishwakarma Institute of Information Technology (VIIT)",
         "location": "Kondhawa (Bk), Pune",
-        "period": "2024 – Present",
+        "period": "2024 – Present · Expected graduation: June 2027",
         "year_start": 2024,
         "year_end": null,
         "status": "pursuing",
-        "description": "Pursuing B.Tech in Computer Engineering. Active in hackathon culture, research publication, and student leadership."
+        "score": "9.1 CGPA",
+        "description": "Pursuing B.Tech in Computer Engineering. Active in hackathon culture, research publication, and student leadership.",
+        "expected_graduation": "June 2027"
       },
       {
         "id": "edu-dkte-poly",
@@ -513,7 +487,7 @@
         "year_end": 2024,
         "status": "completed",
         "score": "94.00% Aggregate",
-        "score_detail": "91.11% (SY) & 97.06% (TY)",
+        "score_detail": "Semester 5: 91.15% & Semester 6: 97.06%",
         "description": "Graduated with distinction. Held the highest student leadership position (General Secretary) in final year."
       },
       {
@@ -532,37 +506,49 @@
     ],
     "professional": [
       {
+        "id": "exp-ttmf",
+        "role": "Product Operations Volunteering",
+        "organization": "The Tann Mann Foundation",
+        "location": "Bengaluru (Remote)",
+        "type": "volunteering",
+        "period": "Jun 2025 - Mar 2026",
+        "year_start": 2025,
+        "year_end": 2026,
+        "description": "Contributed to product operations through dashboard development, reporting, user feedback analysis and workflow improvements.",
+        "highlights": [
+          "Developed dashboards and reports to support product operations",
+          "Analysed user feedback and identified workflow improvements"
+        ]
+      },
+      {
         "id": "exp-svl",
         "role": "Full Stack Web Development Intern",
         "organization": "SVL Automations",
         "location": "Kolhapur",
         "type": "internship",
-        "period": "July 2022",
+        "period": "June – July 2022",
         "year_start": 2022,
         "year_end": 2022,
-        "description": "Completed a full-stack web development internship, gaining hands-on experience with web technologies and production workflows.",
+        "description": "Developed and maintained web applications using PHP and MySQL during a full-stack web development internship.",
         "highlights": [
-          "Developed and deployed full-stack web features",
-          "Worked with real production codebase",
-          "Gained exposure to industry workflows and client requirements"
+          "Developed and maintained web applications using PHP and MySQL"
         ]
       }
     ],
     "leadership": [
       {
         "id": "lead-president-viit",
-        "role": "President",
-        "organization": "Hackathons VIT",
+        "role": "Chairperson",
+        "organization": "Hackathon VIIT",
         "location": "Pune",
         "type": "leadership",
-        "period": "2025 – Present",
+        "period": "Academic Year 2025–26",
         "year_start": 2025,
-        "year_end": null,
-        "description": "Leading the hackathon organizing body at VIIT Pune, responsible for organizing large-scale national-level hackathon events.",
+        "year_end": 2026,
+        "description": "Served as Chairperson of Hackathon VIIT for the academic year 2025–26, coordinating technical events, hackathons, workshops, organizing teams and industry collaborations.",
         "highlights": [
-          "Leading end-to-end hackathon event planning and execution",
-          "Managing a cross-functional organizing team",
-          "Coordinating with sponsors, mentors, and participants"
+          "Coordinated technical events, hackathons and workshops",
+          "Worked with organizing teams and industry collaborators"
         ]
       },
       {
@@ -634,8 +620,8 @@
   "research": [
     {
       "id": "research-acadx-erp",
-      "title": "Acadx: An Departmental ERP System",
-      "short_title": "Acadx ERP",
+      "title": "ACADX — Academic ERP System",
+      "short_title": "ACADX",
       "authors": [
         "Tushar Neje",
         "Neha Patil",
@@ -654,6 +640,168 @@
         "Django",
         "Academic Systems",
         "Web Application"
+      ]
+    },
+    {
+      "id": "research-auto-sentinel",
+      "title": "Auto Sentinel",
+      "short_title": "Auto Sentinel",
+      "authors": [
+        "Tushar Neje",
+        "Neha Patil",
+        "Sandesh Pol"
+      ],
+      "conference": "Publication Pending",
+      "conference_full": "Publication pending, subject to confirmation",
+      "year": 2025,
+      "status": "pending_confirmation",
+      "abstract": "An integrated driver safety system combining real-time driver behaviour analysis, eye-face biometric authentication, emotion detection, and anti-hypnosis alerting to enhance road safety and prevent accidents caused by driver fatigue or distraction.",
+      "pdf_url": null,
+      "images": [
+        "assets/research/auto-sentinel/page-01.webp",
+        "assets/research/auto-sentinel/page-02.webp",
+        "assets/research/auto-sentinel/page-03.webp",
+        "assets/research/auto-sentinel/page-04.webp",
+        "assets/research/auto-sentinel/page-05.webp",
+        "assets/research/auto-sentinel/page-06.webp",
+        "assets/research/auto-sentinel/page-07.webp",
+        "assets/research/auto-sentinel/page-08.webp",
+        "assets/research/auto-sentinel/page-09.webp",
+        "assets/research/auto-sentinel/page-10.webp",
+        "assets/research/auto-sentinel/page-11.webp",
+        "assets/research/auto-sentinel/page-12.webp",
+        "assets/research/auto-sentinel/page-13.webp",
+        "assets/research/auto-sentinel/page-14.webp",
+        "assets/research/auto-sentinel/page-15.webp",
+        "assets/research/auto-sentinel/page-16.webp"
+      ],
+      "tags": [
+        "Computer Vision",
+        "Driver Safety",
+        "AI",
+        "Deep Learning",
+        "Biometrics"
+      ]
+    },
+    {
+      "id": "research-agrisense",
+      "title": "AgriSense: Smart Agriculture Advisory System",
+      "short_title": "AgriSense",
+      "authors": [
+        "Tushar Neje"
+      ],
+      "conference": "Academic Review Paper",
+      "conference_full": "Academic review paper",
+      "year": 2024,
+      "status": "review",
+      "abstract": "A smart agriculture advisory system that leverages IoT sensor data and machine learning to provide real-time, context-aware agricultural recommendations to farmers, improving crop yield and resource efficiency.",
+      "pdf_url": null,
+      "images": [
+        "assets/research/agrisense/page-01.webp",
+        "assets/research/agrisense/page-02.webp",
+        "assets/research/agrisense/page-03.webp",
+        "assets/research/agrisense/page-04.webp",
+        "assets/research/agrisense/page-05.webp",
+        "assets/research/agrisense/page-06.webp",
+        "assets/research/agrisense/page-07.webp",
+        "assets/research/agrisense/page-08.webp"
+      ],
+      "tags": [
+        "Agriculture",
+        "IoT",
+        "Machine Learning",
+        "Advisory System"
+      ]
+    },
+    {
+      "id": "research-smartplate",
+      "title": "SmartPlate: AI-Driven Demand Forecasting & Personalized Nutrition for Non-Funded Canteens",
+      "short_title": "SmartPlate Research",
+      "authors": [
+        "Tushar Neje"
+      ],
+      "conference": "Internal Research Report",
+      "conference_full": "Internal research report",
+      "year": 2025,
+      "status": "report",
+      "abstract": "A comprehensive research paper on applying AI-driven demand forecasting and personalized nutrition recommendation systems to improve the operational efficiency and service quality of non-funded institutional canteens.",
+      "pdf_url": null,
+      "images": [
+        "assets/research/smartplate/page-01.webp",
+        "assets/research/smartplate/page-02.webp",
+        "assets/research/smartplate/page-03.webp",
+        "assets/research/smartplate/page-04.webp",
+        "assets/research/smartplate/page-05.webp",
+        "assets/research/smartplate/page-06.webp",
+        "assets/research/smartplate/page-07.webp",
+        "assets/research/smartplate/page-08.webp"
+      ],
+      "tags": [
+        "AI",
+        "Demand Forecasting",
+        "Nutrition",
+        "Canteen Management",
+        "Machine Learning"
+      ]
+    },
+    {
+      "id": "research-geometry-material-replenishment",
+      "title": "Geometry-Aware ML-Based Material Replenishment for Additive Manufacturing",
+      "short_title": "Material Replenishment",
+      "authors": [
+        "Tushar Neje"
+      ],
+      "conference": "Publication Pending",
+      "conference_full": "Publication pending",
+      "year": null,
+      "status": "pending",
+      "abstract": "An ML-based system for predicting 3D printing yield, material consumption and dynamic inventory replenishment using part geometry.",
+      "pdf_url": null,
+      "images": [],
+      "tags": [
+        "Machine Learning",
+        "Additive Manufacturing",
+        "Material Replenishment"
+      ]
+    },
+    {
+      "id": "research-acrobatic-spider-robot",
+      "title": "Acrobatic Spider Robot",
+      "short_title": "Acrobatic Spider Robot",
+      "authors": [
+        "Tushar Neje"
+      ],
+      "conference": "Patent in Process",
+      "conference_full": "Patent in process",
+      "year": null,
+      "status": "patent_in_process",
+      "abstract": "An IoT robot prototype for video streaming, location tracking and remote monitoring in hazardous environments. The patent is in process.",
+      "pdf_url": null,
+      "images": [],
+      "tags": [
+        "IoT",
+        "Robotics",
+        "Remote Monitoring"
+      ]
+    },
+    {
+      "id": "research-secure-data-wiping",
+      "title": "Secure Data Wiping System",
+      "short_title": "Secure Data Wiping",
+      "authors": [
+        "Tushar Neje"
+      ],
+      "conference": "Patent in Process",
+      "conference_full": "Patent in process",
+      "year": null,
+      "status": "patent_in_process",
+      "abstract": "A secure data wiping system designed to support safe, verifiable data erasure for IT asset recycling and e-waste management. The patent is in process.",
+      "pdf_url": null,
+      "images": [],
+      "tags": [
+        "Data Security",
+        "Data Erasure",
+        "E-Waste Management"
       ]
     }
   ],

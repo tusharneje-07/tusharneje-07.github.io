@@ -1,11 +1,19 @@
 [
   {
     "id": "archboard",
-    "title": "Archboard – System Architecture Diagram Editor",
-    "short_title": "Archboard",
-    "tag": "Agent-first diagramming for technical architecture, presentation, and export.",
-    "description": "Archboard is an agent-first browser application for creating, editing, presenting, and exporting system architecture diagrams. It gives engineers, teams, and coding agents a dense but controllable canvas with React Flow interactions, configurable nodes and connections, 21 built-in themes, local project persistence, JSON import/export, PNG/SVG export, presentation mode, and an MCP endpoint for validating and rendering diagram artifacts.",
-    "tech_stack": ["React", "TypeScript", "Vite", "React Flow", "Zustand", "MCP", "DOMPurify", "html-to-image"],
+    "title": "ArchBoard — Architecture Diagramming Platform",
+    "short_title": "ArchBoard",
+    "description": "A browser-based platform for creating, editing and exporting system architecture diagrams. Features an interactive diagram editor, customizable components, project storage, multiple themes and JSON, PNG and SVG export. It also includes an MCP integration that enables AI applications to generate and render diagrams.",
+    "tech_stack": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "React Flow",
+      "Zustand",
+      "MCP",
+      "DOMPurify",
+      "html-to-image"
+    ],
     "screenshots": [
       "assets/projects/archboard/01.png"
     ],
@@ -15,15 +23,23 @@
     "live_url": "https://archboard-iota.vercel.app/",
     "featured": false,
     "category": "web",
-    "color_accent": "#38bdf8"
+    "color_accent": "#38bdf8",
+    "capability": "Product development and technology integration."
   },
   {
     "id": "open-keypool",
-    "title": "Open KeyPool – API Key Rotation & Rate Limit Library",
-    "short_title": "Open KeyPool",
-    "tag": "Minimal Python library for pooling and rotating API keys with Async, Provider Presets & Cloud Secrets support.",
-    "description": "Minimal Python library for pooling and rotating API keys to avoid HTTP 429 rate-limit errors. Features AsyncKeyPool, provider presets (Groq, OpenAI, Gemini, Together), high-level pool.call(), Doppler/AWS/GCP loaders, round-robin or LRU rotation, and automatic rate-limit cooldowns.",
-    "tech_stack": ["Python", "PyPI", "AsyncIO", "Doppler", "AWS Secrets", "GCP Secrets", "API Key Pool"],
+    "title": "open-keypool — Python API Key Management Library",
+    "short_title": "open-keypool",
+    "description": "A lightweight, open-source Python library published on PyPI for managing and rotating API keys. Supports eight AI service providers, synchronous and asynchronous execution, automatic retries, rate-limit recovery and cloud secret management integrations.",
+    "tech_stack": [
+      "Python",
+      "PyPI",
+      "AsyncIO",
+      "Doppler",
+      "AWS Secrets",
+      "GCP Secrets",
+      "API Key Pool"
+    ],
     "screenshots": [
       "assets/projects/open-keypool/01.png"
     ],
@@ -33,15 +49,23 @@
     "live_url": "projects/open-keypool/index.html",
     "featured": false,
     "category": "tools",
-    "color_accent": "#3775a9"
+    "color_accent": "#3775a9",
+    "capability": "Python library development and API error handling."
   },
   {
     "id": "respirex",
-    "title": "RespireX – AI-Powered Lung Disease Detection",
+    "title": "RespireX — AI-Assisted Lung Disease Analysis",
     "short_title": "RespireX",
-    "tag": "AI-driven early detection for accessible lung healthcare.",
-    "description": "RespireX is an AI-powered healthcare platform designed to detect lung diseases from chest X-ray images quickly and accurately. The system uses deep learning models to analyze X-rays and identify potential abnormalities, enabling early diagnosis and reducing reliance on expensive diagnostic methods such as CT scans and biopsies. It features an interactive dashboard that allows doctors and patients to upload X-rays, view AI-generated predictions, and access visual insights.",
-    "tech_stack": ["Python", "Deep Learning", "Django", "React.js", "HTML", "CSS", "JavaScript"],
+    "description": "An AI-powered healthcare prototype that integrates deep learning models for chest X-ray classification and symptom-based disease prediction. The application includes Django-based inference APIs, a React dashboard, prediction history and LLM-generated insights.",
+    "tech_stack": [
+      "Python",
+      "Deep Learning",
+      "Django",
+      "React.js",
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
     "screenshots": [
       "assets/projects/respirex/01.jpg",
       "assets/projects/respirex/02.jpg",
@@ -55,15 +79,30 @@
     "live_url": null,
     "featured": false,
     "category": "ai",
-    "color_accent": "#ef4444"
+    "color_accent": "#ef4444",
+    "capability": "Applied AI and model integration."
   },
   {
     "id": "acadx-erp",
-    "title": "ACADX – Enterprise Resource Planning System",
-    "short_title": "ACADX ERP",
-    "tag": "Seamless access to your enterprise's potential.",
-    "description": "ACADX is an academic ERP system designed for Schools, Colleges, and Polytechnic institutions to manage attendance, academic scores, and administrative workflows efficiently. It provides modules for attendance tracking, MSBTE-compatible score management, and digital NOC processing, along with AI-powered reports and export features. The system improves transparency, reduces administrative workload, and enables seamless collaboration among students, faculty, HODs, and staff through a responsive web platform.",
-    "tech_stack": ["Python", "Django 5.0", "MySQL", "MariaDB", "Django ORM", "HTML5", "CSS3", "JavaScript", "Bootstrap", "ReportLab", "Pandas", "NumPy", "XlsxWriter", "Google AI"],
+    "title": "ACADX — Academic ERP System",
+    "short_title": "ACADX",
+    "description": "A modular academic ERP system developed using Django and MySQL for educational institutions. It integrates attendance management, academic score processing, digital NOC workflows, role-based access and administrative reporting to simplify institutional operations.",
+    "tech_stack": [
+      "Python",
+      "Django 5.0",
+      "MySQL",
+      "MariaDB",
+      "Django ORM",
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Bootstrap",
+      "ReportLab",
+      "Pandas",
+      "NumPy",
+      "XlsxWriter",
+      "Google AI"
+    ],
     "screenshots": [
       "assets/projects/acadx-erp/01.png",
       "assets/projects/acadx-erp/02.png",
@@ -89,15 +128,26 @@
     "live_url": null,
     "featured": false,
     "category": "web",
-    "color_accent": "#3b82f6"
+    "color_accent": "#3b82f6",
+    "capability": "Requirement analysis and workflow automation."
   },
   {
     "id": "replate",
-    "title": "RePlate – AI-Driven Smart Surplus Food Redistribution",
+    "title": "RePlate — Surplus Food Marketplace",
     "short_title": "RePlate",
-    "tag": "Connecting surplus food to consumers while reducing carbon emissions and food waste.",
-    "description": "RePlate is an AI-powered marketplace platform that connects restaurants, bakeries, and grocery stores with nearby consumers to redistribute surplus food before it expires. The system uses AI-driven demand forecasting, smart dynamic pricing, and location-based discovery to recommend discounted surplus food to users. If items remain unsold, the platform intelligently redirects them to nearby NGOs with optimized pickup routes, reducing food waste and improving food accessibility.",
-    "tech_stack": ["React.js", "TypeScript", "Tailwind CSS", "Python", "FastAPI", "Groq LLM", "Razorpay API", "Leaflet Maps", "Charts.js", "Relational Database"],
+    "description": "A surplus food marketplace designed to connect food businesses with nearby consumers. The application explores dynamic pricing, location-based discovery and redistribution of unsold food to NGOs through a digital platform.",
+    "tech_stack": [
+      "React.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Python",
+      "FastAPI",
+      "Groq LLM",
+      "Razorpay API",
+      "Leaflet Maps",
+      "Charts.js",
+      "Relational Database"
+    ],
     "screenshots": [
       "assets/projects/replate/01.png",
       "assets/projects/replate/02.png",
@@ -125,15 +175,24 @@
     "live_url": null,
     "featured": false,
     "category": "ai",
-    "color_accent": "#22c55e"
+    "color_accent": "#22c55e",
+    "capability": "Software prototyping and business problem-solving."
   },
   {
     "id": "synedra-ai",
     "title": "Synedra AI",
     "short_title": "Synedra AI",
-    "tag": "Where ideas debate, decisions evolve.",
-    "description": "Synedra AI is an agentic multi-AI marketing strategy system that autonomously debates, decides, and executes end-to-end marketing strategies. Instead of relying on a single AI model, it uses a council of specialized agents (such as Trend, Brand, Risk, Engagement, and CMO agents) that analyze trends, evaluate risks, and generate platform-specific content strategies. The system employs structured debate and reasoning between agents to reach strategic decisions and continuously improves through a feedback loop using real engagement analytics.",
-    "tech_stack": ["Python", "Flask", "HTML", "CSS", "JavaScript", "Tailwind CSS", "Groq API", "Llama-3.3-70B-Versatile"],
+    "description": "An experimental multi-agent marketing strategy application that uses specialized AI agents to analyse trends, evaluate risks, assess brand suitability and generate marketing strategies through structured discussions.",
+    "tech_stack": [
+      "Python",
+      "Flask",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Tailwind CSS",
+      "Groq API",
+      "Llama-3.3-70B-Versatile"
+    ],
     "screenshots": [
       "assets/projects/synedra-ai/01.png",
       "assets/projects/synedra-ai/02.png",
@@ -155,15 +214,24 @@
     "live_url": null,
     "featured": false,
     "category": "ai",
-    "color_accent": "#8b5cf6"
+    "color_accent": "#8b5cf6",
+    "capability": "Experimentation with multi-agent workflows."
   },
   {
     "id": "smartplate",
-    "title": "SmartPlate – AI-Driven Canteen Management & Food Recommendation",
+    "title": "SmartPlate — Food Discovery and Canteen Management",
     "short_title": "SmartPlate",
-    "tag": "AI-driven smart canteen platform for personalized food discovery and demand forecasting.",
-    "description": "SmartPlate is an AI-powered mobile-first platform designed to modernize campus canteen operations through intelligent food discovery, personalized dish recommendations, and machine learning-based demand forecasting. The system connects students, vendors, and administrators through dedicated interfaces that enable real-time menu updates, food ordering, and operational insights.",
-    "tech_stack": ["Mobile-First UI", "Machine Learning", "Cloud Deployment", "Web Admin Portal", "Data Analytics", "Django", "Python", "Tailwind CSS"],
+    "description": "A digital food discovery and canteen management application designed to connect students and food vendors through menu listings, location-based discovery and food ordering features.",
+    "tech_stack": [
+      "Mobile-First UI",
+      "Machine Learning",
+      "Cloud Deployment",
+      "Web Admin Portal",
+      "Data Analytics",
+      "Django",
+      "Python",
+      "Tailwind CSS"
+    ],
     "screenshots": [
       "assets/projects/smartplate/01.png",
       "assets/projects/smartplate/02.png",
@@ -184,15 +252,24 @@
     "live_url": null,
     "featured": false,
     "category": "ai",
-    "color_accent": "#f97316"
+    "color_accent": "#f97316",
+    "capability": "Application development."
   },
   {
     "id": "nyayasearch",
-    "title": "NyayaSearch – Discover Indian Law with AI Precision",
+    "title": "NyayaSearch — Indian Legal Search Application",
     "short_title": "NyayaSearch",
-    "tag": "Discover Indian Law with AI Precision.",
-    "description": "NyayaSearch is an AI-powered legal search platform designed to help lawyers, law students, and researchers efficiently discover Indian legal information. The system enables advanced search of legal resources using filters such as keywords, court names, and dates, while also providing a live legal news feed for staying updated with recent developments. Powered by large language models, the platform improves legal research by delivering more accurate and context-aware results through an intuitive web interface.",
-    "tech_stack": ["React.js", "TypeScript", "Python", "Django", "Google Gemini LLM", "HTML", "CSS", "JavaScript"],
+    "description": "An AI-integrated legal search application for exploring Indian legal information. Supports advanced search filters, legal news and LLM-assisted research through a Django and React application.",
+    "tech_stack": [
+      "React.js",
+      "TypeScript",
+      "Python",
+      "Django",
+      "Google Gemini LLM",
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
     "screenshots": [
       "assets/projects/nyayasearch/01.png",
       "assets/projects/nyayasearch/02.png",
@@ -212,15 +289,25 @@
     "live_url": null,
     "featured": false,
     "category": "ai",
-    "color_accent": "#f59e0b"
+    "color_accent": "#f59e0b",
+    "capability": "API and LLM integration."
   },
   {
     "id": "metashield",
-    "title": "Meta-Shield – AI-Powered Sensitive Document Classification",
+    "title": "Meta-Shield — Metadata-Based Document Classification",
     "short_title": "Meta-Shield",
-    "tag": "Privacy-preserving AI classification using document metadata.",
-    "description": "Meta-Shield is an AI-powered document classification system that identifies whether a file is Sensitive or Non-Sensitive using only file metadata, without analyzing document content. The platform leverages a Random Forest machine learning model to analyze metadata attributes such as file name, size, type, and timestamps, enabling privacy-preserving classification with confidence scoring.",
-    "tech_stack": ["Python", "Scikit-Learn", "Pandas", "NumPy", "Joblib", "Django", "HTML", "CSS", "Random Forest"],
+    "description": "A machine learning-based document classification application that identifies potentially sensitive files using metadata rather than analysing their actual contents.",
+    "tech_stack": [
+      "Python",
+      "Scikit-Learn",
+      "Pandas",
+      "NumPy",
+      "Joblib",
+      "Django",
+      "HTML",
+      "CSS",
+      "Random Forest"
+    ],
     "screenshots": [],
     "cover": null,
     "github_url": "https://github.com/tusharneje-07/MetaShield",
@@ -228,15 +315,24 @@
     "live_url": null,
     "featured": false,
     "category": "ai",
-    "color_accent": "#06b6d4"
+    "color_accent": "#06b6d4",
+    "capability": "Applied machine learning."
   },
   {
     "id": "orgcanvas",
-    "title": "OrgCanvas – Organization Chart Maker",
+    "title": "OrgCanvas — Organizational Hierarchy Visualizer",
     "short_title": "OrgCanvas",
-    "tag": "Interactive organizational hierarchy visualization from Excel data.",
-    "description": "A Flask-based web application that allows users to create, edit, and visualize organizational hierarchies using Excel data. Supports Excel import/export, live editing, and automatic validation to prevent circular references. Features interactive chart with zoom/pan, collapsible nodes, drag-and-drop reassignment, and department-based color coding.",
-    "tech_stack": ["Python", "Flask", "HTML5", "CSS3", "Vanilla JavaScript", "openpyxl", "Pillow", "ReportLab"],
+    "description": "A Flask application for creating and visualizing organizational hierarchies from Excel data, with hierarchy editing, data validation and chart export.",
+    "tech_stack": [
+      "Python",
+      "Flask",
+      "HTML5",
+      "CSS3",
+      "Vanilla JavaScript",
+      "openpyxl",
+      "Pillow",
+      "ReportLab"
+    ],
     "screenshots": [
       "assets/projects/orgcanvas/01.png"
     ],
@@ -246,15 +342,22 @@
     "live_url": null,
     "featured": false,
     "category": "web",
-    "color_accent": "#eab308"
+    "color_accent": "#eab308",
+    "capability": "Data processing and visualization."
   },
   {
     "id": "snapgrid",
-    "title": "SnapGrid – Photo Arranger",
+    "title": "SnapGrid — Photo Layout Utility",
     "short_title": "SnapGrid",
-    "tag": "Drag, drop, and arrange photos into PDF layouts.",
-    "description": "A web-based photo arrangement tool that allows users to organize, edit, and export photo collections into professionally formatted PDF layouts. Provides an intuitive drag-and-drop interface, built-in image editor with cropping, rotation, and color adjustments, real-time PDF preview, customizable paper sizes, and watermarking support.",
-    "tech_stack": ["HTML5", "CSS3", "JavaScript ES6", "Bootstrap 5", "PDF-lib.js", "Canvas API"],
+    "description": "A browser-based utility for arranging, editing and exporting photo collections into customizable PDF layouts.",
+    "tech_stack": [
+      "HTML5",
+      "CSS3",
+      "JavaScript ES6",
+      "Bootstrap 5",
+      "PDF-lib.js",
+      "Canvas API"
+    ],
     "screenshots": [
       "assets/projects/snapgrid/01.png"
     ],
@@ -264,15 +367,20 @@
     "live_url": "projects/photoarranger/SinglePageLayout.html",
     "featured": false,
     "category": "web",
-    "color_accent": "#ec4899"
+    "color_accent": "#ec4899",
+    "capability": "Practical utility development."
   },
   {
     "id": "agent-limit",
-    "title": "Agent Limit – Terminal Usage Limit Monitor",
-    "short_title": "Agent Limit",
-    "tag": "Terminal usage limit monitor for Claude Code, Codex, and OpenCode Go.",
-    "description": "agent-limits reports Claude Code, Codex, and OpenCode Go usage limits directly in the terminal with customizable views, bar graphs, and caching.",
-    "tech_stack": ["Rust", "Cargo", "CLI", "Terminal UI"],
+    "title": "Agent Limit — agent-limits Showcase",
+    "short_title": "Agent Limit (agent-limits)",
+    "description": "The upstream agent-limits CLI was created by f4ah6o. My contribution is limited to the portfolio integration: I added the project entry, preview image and Cargo installation shortcut. I have not modified or authored the upstream CLI.",
+    "tech_stack": [
+      "Rust (upstream project)",
+      "Cargo",
+      "CLI",
+      "Terminal UI"
+    ],
     "screenshots": [
       "projects/agent-limit/agent-limit.png"
     ],
@@ -282,6 +390,7 @@
     "live_url": "projects/redirect.html?url=https://github.com/f4ah6o/agent-limits",
     "featured": false,
     "category": "tools",
-    "color_accent": "#f59e0b"
+    "color_accent": "#f59e0b",
+    "capability": "Transparent project documentation and attribution."
   }
 ]

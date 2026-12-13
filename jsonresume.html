@@ -86,7 +86,7 @@
     <header>
       <div class="meta">
         <h1 class="name" id="name">Loading…</h1>
-        <div class="title" id="title">Full-Stack Developer & AI Builder</div>
+        <div class="title" id="title">Software Developer | Applied AI &amp; Automation</div>
         <div class="contact" id="contact-line"></div>
       </div>
       <img id="avatar" class="avatar" src="assets/me_2.jpg" alt="avatar"/>
@@ -230,6 +230,7 @@
           row.appendChild(el('div',{class:'right'},[e.period || '']));
           sec.appendChild(row);
           if(e.score) sec.appendChild(el('div',{class:'muted'},['Score: '+e.score]));
+          if(e.score_detail) sec.appendChild(el('div',{class:'muted'},[e.score_detail]));
         });
         content.appendChild(sec);
       }
@@ -241,7 +242,7 @@
         data.projects.forEach(p=>{
           const row = el('div',{style:'margin-bottom:12px'});
           row.appendChild(el('div',{style:'font-weight:700'},[p.title]));
-          if(p.tag) row.appendChild(el('div',{class:'muted'},[p.tag]));
+          if(p.capability || p.tag) row.appendChild(el('div',{class:'muted'},[p.capability || p.tag]));
           if(p.description) row.appendChild(el('div',{style:'margin-top:6px'},[el('div',{class:'muted'},[p.description])]));
           if(Array.isArray(p.tech_stack) && p.tech_stack.length) row.appendChild(el('div',{class:'tech'},['Tech: '+p.tech_stack.join(', ')]));
           const links = [];
@@ -280,11 +281,11 @@
       // Research
       if(Array.isArray(data.research) && data.research.length){
         const sec = el('section',{class:'section'});
-        sec.appendChild(el('h2',{},['Research & Publications']));
+        sec.appendChild(el('h2',{},['Research, Publications & Innovations']));
         data.research.forEach(r=>{
           const row = el('div',{},[]);
           row.appendChild(el('div',{style:'font-weight:700'},[r.title + (r.year?(' ('+r.year+')'):'')]));
-          row.appendChild(el('div',{class:'muted'},[joinText(r.authors||[],' , ') + (r.conference?(' — '+r.conference):'')]));
+          row.appendChild(el('div',{class:'muted'},[joinText(r.authors||[],' , ') + ((r.conference_full || r.conference)?(' — '+(r.conference_full || r.conference)):'')]));
           if(r.pdf_url) row.appendChild(el('div',{class:'muted',html:'<a href="'+r.pdf_url+'" target="_blank" rel="noopener">PDF</a>'}));
           sec.appendChild(row);
         });

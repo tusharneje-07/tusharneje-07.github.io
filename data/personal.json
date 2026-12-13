@@ -1,10 +1,11 @@
 {
   "name": "Tushar Neje",
   "name_short": "Tushar",
-  "title": "Full-Stack Developer & AI Builder",
-  "tagline": "Diligent • Committed • Consistent",
-  "bio": "I'm a Computer Engineering student at VIIT Pune, building AI-powered systems and full-stack platforms. I care deeply about clean architecture, purposeful UI, and systems that actually solve problems. From ERP platforms to legal AI search to lung disease detection — I build things that matter.",
-  "bio_extended": "Polytechnic graduate with 94% aggregate (DKTE, Ichalkaranji) and currently pursuing B.Tech at Vishwakarma Institute of Information Technology, Pune. I've led student councils, organized hackathons, and shipped production systems across healthcare, legal, agriculture, and education domains. My stack centers on Python, Django, React, and AI/ML integration — with a growing interest in system design and developer tooling.",
+  "title": "Software Developer | Applied AI & Automation",
+  "tagline": "Understand. Build. Improve.",
+  "bio": "I'm a final-year Computer Engineering student at VIIT Pune with a project-driven approach to software development. I enjoy understanding problems, exploring possible solutions and combining technologies to build functional software products.",
+  "bio_secondary": "My interests include agentic coding, applied AI, workflow automation and Python backend development. I use AI coding tools to accelerate development while focusing on requirement analysis, experimentation, testing and continuous improvement.",
+  "bio_extended": "My technical journey has been shaped by personal projects, open-source development, hackathons and academic research. Beyond software development, I have experience in student leadership, technical event management and product operations. I enjoy exploring new technologies and understanding how they can be applied to solve real-world problems.",
   "location": "Pune, India",
   "location_secondary": "Ichalkaranji, Maharashtra, India",
   "email": "nejetushar07@gmail.com",
@@ -64,9 +65,9 @@
   "maps_url": "https://www.google.com/maps/place/Pune,+Maharashtra/@18.5038344,73.7098091,49018m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3bc2bf2e67461101:0x828d43bf9d9ee343!8m2!3d18.5246091!4d73.8786239!16zL20vMDE1eTJx!5m1!1e1?entry=ttu&g_ep=EgoyMDI2MDMxMS4wIKXMDSoASAFQAw%3D%3D",
   "hero_cipher": {
     "lines": [
-      "I'm a full-stack developer.",
-      "I build AI-powered products.",
-      "I design clean, scalable systems."
+      "I build practical software products.",
+      "I explore AI and automation.",
+      "I turn requirements into working solutions."
     ],
     "charset": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789@#$%&*+-_",
     "timings": {
