@@ -1,253 +1,244 @@
 {
   "categories": [
     {
-      "id": "languages",
-      "label": "Languages",
+      "id": "core-capabilities",
+      "label": "Core Capabilities",
       "icon": "code",
       "skills": [
         {
-          "name": "C",
-          "proficiency": "",
-          "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg"
+          "name": "Requirement Analysis"
         },
         {
-          "name": "C++",
-          "proficiency": "",
-          "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg"
+          "name": "Solution Planning"
         },
         {
-          "name": "Python",
-          "proficiency": "",
-          "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
-        },
-        {
-          "name": "Java",
-          "proficiency": "",
-          "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"
-        },
-        {
-          "name": "HTML5",
-          "proficiency": "",
-          "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
-        },
-        {
-          "name": "CSS3",
-          "proficiency": "",
-          "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"
-        },
-        {
-          "name": "JavaScript",
-          "proficiency": "",
-          "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
-        },
-        {
-          "name": "PHP",
-          "proficiency": "",
-          "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg"
-        },
-        {
-          "name": "VB.NET",
-          "proficiency": "",
-          "icon_url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/visualstudio/visualstudio-plain.svg"
+          "name": "Rapid Prototyping"
         }
       ]
     },
     {
-      "id": "frameworks",
-      "label": "Frameworks & Libraries",
-      "icon": "layers",
+      "id": "development-approach",
+      "label": "Development Approach",
+      "icon": "code",
       "skills": [
         {
+          "name": "Agentic Coding"
+        },
+        {
+          "name": "AI-Assisted Development"
+        },
+        {
+          "name": "Prompt Engineering"
+        },
+        {
+          "name": "Testing & Debugging"
+        }
+      ]
+    },
+    {
+      "id": "application-development",
+      "label": "Application Development",
+      "icon": "code",
+      "skills": [
+        {
+          "name": "Software Product Development"
+        },
+        {
+          "name": "API Integration"
+        },
+        {
+          "name": "Workflow Automation"
+        }
+      ]
+    },
+    {
+      "id": "ai-ml-exposure",
+      "label": "AI & ML Exposure",
+      "icon": "code",
+      "skills": [
+        {
+          "name": "LLM Integration"
+        },
+        {
+          "name": "AI Workflows"
+        },
+        {
+          "name": "Model Integration"
+        },
+        {
+          "name": "Computer Vision",
+          "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg"
+        },
+        {
+          "name": "Scikit-learn",
+          "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg"
+        },
+        {
+          "name": "MCP"
+        }
+      ]
+    },
+    {
+      "id": "backend-technologies",
+      "label": "Backend Technologies",
+      "icon": "code",
+      "skills": [
+        {
+          "name": "Python",
+          "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
+        },
+        {
           "name": "Django",
-          "proficiency": "",
           "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg"
         },
         {
-          "name": "FastAPI",
-          "proficiency": "",
-          "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg"
-        },
-        {
           "name": "Flask",
-          "proficiency": "",
           "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg"
         },
         {
-          "name": "React.js",
-          "proficiency": "",
+          "name": "FastAPI",
+          "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg"
+        },
+        {
+          "name": "REST API Development & Integration"
+        }
+      ]
+    },
+    {
+      "id": "frontend-technologies",
+      "label": "Frontend Technologies",
+      "icon": "code",
+      "skills": [
+        {
+          "name": "React",
           "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"
         },
         {
+          "name": "TypeScript",
+          "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg"
+        },
+        {
+          "name": "JavaScript",
+          "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+        },
+        {
+          "name": "HTML",
+          "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+        },
+        {
+          "name": "CSS",
+          "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"
+        },
+        {
           "name": "Tailwind CSS",
-          "proficiency": "",
           "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg"
-        },
-        {
-          "name": "Bootstrap",
-          "proficiency": "",
-          "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg"
-        },
-        {
-          "name": "Tkinter",
-          "proficiency": "",
-          "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
         }
       ]
     },
     {
       "id": "databases",
       "label": "Databases",
-      "icon": "database",
+      "icon": "code",
       "skills": [
         {
           "name": "MySQL",
-          "proficiency": "",
           "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"
         },
         {
           "name": "SQLite",
-          "proficiency": "",
           "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg"
         },
         {
           "name": "PostgreSQL",
-          "proficiency": "",
           "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg"
         }
       ]
     },
     {
-      "id": "ai-ml",
-      "label": "AI / ML",
-      "icon": "cpu",
+      "id": "development-tools",
+      "label": "Development Tools",
+      "icon": "code",
       "skills": [
         {
-          "name": "LLM Integration",
-          "proficiency": "",
-          "icon_url": "https://cdn.simpleicons.org/claude/D97757"
+          "name": "Linux",
+          "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg"
         },
         {
-          "name": "Prompt Engineering",
-          "proficiency": "",
-          "icon_url": "https://cdn.simpleicons.org/markdown/ffffff"
+          "name": "OpenCode"
         },
         {
-          "name": "Computer Vision (OpenCV)",
-          "proficiency": "",
-          "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg"
-        },
-        {
-          "name": "Scikit-Learn (Basics)",
-          "proficiency": "",
-          "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg"
-        },
-        {
-          "name": "AI API Integration",
-          "proficiency": "",
-          "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg"
-        }
-      ]
-    },
-    {
-      "id": "tools-devops",
-      "label": "Tools & DevOps",
-      "icon": "tool",
-      "skills": [
-        {
-          "name": "Git / GitHub",
-          "proficiency": "",
+          "name": "Git",
           "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"
         },
         {
-          "name": "REST API Development",
-          "proficiency": "",
-          "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg"
+          "name": "GitHub",
+          "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg"
         },
         {
-          "name": "Docker (Basics)",
-          "proficiency": "",
-          "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg"
+          "name": "Zed"
         },
         {
           "name": "Postman",
-          "proficiency": "",
           "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg"
-        },
-        {
-          "name": "VS Code",
-          "proficiency": "",
-          "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg"
-        },
-        {
-          "name": "Antigravity",
-          "proficiency": "",
-          "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg"
-        },
-        {
-          "name": "OpenCode",
-          "proficiency": "",
-          "icon_url": "https://cdn.simpleicons.org/githubcopilot/ffffff"
         }
       ]
     },
     {
-      "id": "concepts",
-      "label": "Concepts & Practices",
-      "icon": "book-open",
+      "id": "additional-exposure",
+      "label": "Additional Exposure",
+      "icon": "code",
       "skills": [
         {
-          "name": "Backend Development",
-          "proficiency": "",
-          "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
+          "name": "C",
+          "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg"
         },
         {
-          "name": "REST API Design",
-          "proficiency": "",
-          "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg"
+          "name": "C++",
+          "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg"
         },
         {
-          "name": "Authentication (JWT/OAuth)",
-          "proficiency": "",
-          "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oauth/oauth-original.svg"
+          "name": "Java",
+          "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"
         },
         {
-          "name": "Database Design",
-          "proficiency": "",
-          "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"
+          "name": "PHP",
+          "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg"
         },
         {
-          "name": "MVC Architecture",
-          "proficiency": "",
-          "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg"
+          "name": "VB.NET",
+          "icon_url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/visualstudio/visualstudio-plain.svg"
         },
         {
-          "name": "API Testing & Debugging",
-          "proficiency": "",
-          "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg"
+          "name": "Docker (Basics)",
+          "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg"
         }
       ]
-    }
-  ],
-  "competitive_coding": [
-    {
-      "platform": "HackerRank",
-      "url": "https://www.hackerrank.com/profile/nejetushar07",
-      "label": "HackerRank"
     },
     {
-      "platform": "CodeChef",
-      "url": "https://www.codechef.com/users/nejetushar07",
-      "label": "CodeChef"
+      "id": "technical-concepts",
+      "label": "Technical Concepts & Exposure",
+      "icon": "code",
+      "skills": [
+        {
+          "name": "Database Design"
+        },
+        {
+          "name": "Authentication (JWT/OAuth)"
+        },
+        {
+          "name": "MVC Architecture"
+        }
+      ]
     },
     {
-      "platform": "HackerEarth",
-      "url": "https://www.hackerearth.com/@nejetushar07",
-      "label": "HackerEarth"
-    },
-    {
-      "platform": "LeetCode",
-      "url": "https://leetcode.com/u/tusharneje/",
-      "label": "LeetCode"
+      "id": "currently-learning",
+      "label": "Currently Learning",
+      "icon": "code",
+      "skills": [
+        {
+          "name": "System Design"
+        }
+      ]
     }
   ]
 }

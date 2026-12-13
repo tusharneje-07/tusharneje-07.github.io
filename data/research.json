@@ -1,9 +1,14 @@
 [
   {
     "id": "research-acadx-erp",
-    "title": "Acadx: An Departmental ERP System",
-    "short_title": "Acadx ERP",
-    "authors": ["Tushar Neje", "Neha Patil", "Rushabh Zore", "Runali Ramdurge"],
+    "title": "ACADX — Academic ERP System",
+    "short_title": "ACADX",
+    "authors": [
+      "Tushar Neje",
+      "Neha Patil",
+      "Rushabh Zore",
+      "Runali Ramdurge"
+    ],
     "conference": "IJIRCCE",
     "conference_full": "International Journal of Innovative Research in Computer and Communication Engineering",
     "year": 2025,
@@ -11,48 +16,173 @@
     "abstract": "A departmental ERP system for academic institutions enabling automated attendance tracking, score management, digital NOC processing, and AI-powered reporting. Designed to reduce administrative overhead and improve transparency across institutional hierarchies.",
     "pdf_url": "https://ijircce.com/admin/main/storage/app/pdf/NFeWUCxFGWKnEKH0UdJMokxx8BUEL5Bn3IK2BPB6.pdf",
     "images": [],
-    "tags": ["ERP", "Django", "Academic Systems", "Web Application"]
+    "tags": [
+      "ERP",
+      "Django",
+      "Academic Systems",
+      "Web Application"
+    ]
   },
   {
     "id": "research-auto-sentinel",
-    "title": "Auto Sentinel: Integrating Driver Behaviour Analysis, Eye-Face Authentication, Emotion Detection, and Anti-Hypnosis Features",
+    "title": "Auto Sentinel",
     "short_title": "Auto Sentinel",
-    "authors": ["Tushar Neje", "Neha Patil", "Sandesh Pol"],
+    "authors": [
+      "Tushar Neje",
+      "Neha Patil",
+      "Sandesh Pol"
+    ],
     "conference": "Publication Pending",
-    "conference_full": "Pending Publication",
+    "conference_full": "Publication pending, subject to confirmation",
     "year": 2025,
-    "status": "pending",
+    "status": "pending_confirmation",
     "abstract": "An integrated driver safety system combining real-time driver behaviour analysis, eye-face biometric authentication, emotion detection, and anti-hypnosis alerting to enhance road safety and prevent accidents caused by driver fatigue or distraction.",
     "pdf_url": null,
-    "images": ["assets/research/auto-sentinel/page-01.webp", "assets/research/auto-sentinel/page-02.webp", "assets/research/auto-sentinel/page-03.webp", "assets/research/auto-sentinel/page-04.webp", "assets/research/auto-sentinel/page-05.webp", "assets/research/auto-sentinel/page-06.webp", "assets/research/auto-sentinel/page-07.webp", "assets/research/auto-sentinel/page-08.webp", "assets/research/auto-sentinel/page-09.webp", "assets/research/auto-sentinel/page-10.webp", "assets/research/auto-sentinel/page-11.webp", "assets/research/auto-sentinel/page-12.webp", "assets/research/auto-sentinel/page-13.webp", "assets/research/auto-sentinel/page-14.webp", "assets/research/auto-sentinel/page-15.webp", "assets/research/auto-sentinel/page-16.webp"],
-    "tags": ["Computer Vision", "Driver Safety", "AI", "Deep Learning", "Biometrics"]
+    "images": [
+      "assets/research/auto-sentinel/page-01.webp",
+      "assets/research/auto-sentinel/page-02.webp",
+      "assets/research/auto-sentinel/page-03.webp",
+      "assets/research/auto-sentinel/page-04.webp",
+      "assets/research/auto-sentinel/page-05.webp",
+      "assets/research/auto-sentinel/page-06.webp",
+      "assets/research/auto-sentinel/page-07.webp",
+      "assets/research/auto-sentinel/page-08.webp",
+      "assets/research/auto-sentinel/page-09.webp",
+      "assets/research/auto-sentinel/page-10.webp",
+      "assets/research/auto-sentinel/page-11.webp",
+      "assets/research/auto-sentinel/page-12.webp",
+      "assets/research/auto-sentinel/page-13.webp",
+      "assets/research/auto-sentinel/page-14.webp",
+      "assets/research/auto-sentinel/page-15.webp",
+      "assets/research/auto-sentinel/page-16.webp"
+    ],
+    "tags": [
+      "Computer Vision",
+      "Driver Safety",
+      "AI",
+      "Deep Learning",
+      "Biometrics"
+    ]
   },
   {
     "id": "research-agrisense",
     "title": "AgriSense: Smart Agriculture Advisory System",
     "short_title": "AgriSense",
-    "authors": ["Tushar Neje"],
-    "conference": "SEPM Review",
-    "conference_full": "Software Engineering and Project Management Review Paper",
+    "authors": [
+      "Tushar Neje"
+    ],
+    "conference": "Academic Review Paper",
+    "conference_full": "Academic review paper",
     "year": 2024,
     "status": "review",
     "abstract": "A smart agriculture advisory system that leverages IoT sensor data and machine learning to provide real-time, context-aware agricultural recommendations to farmers, improving crop yield and resource efficiency.",
     "pdf_url": null,
-    "images": ["assets/research/agrisense/page-01.webp", "assets/research/agrisense/page-02.webp", "assets/research/agrisense/page-03.webp", "assets/research/agrisense/page-04.webp", "assets/research/agrisense/page-05.webp", "assets/research/agrisense/page-06.webp", "assets/research/agrisense/page-07.webp", "assets/research/agrisense/page-08.webp"],
-    "tags": ["Agriculture", "IoT", "Machine Learning", "Advisory System"]
+    "images": [
+      "assets/research/agrisense/page-01.webp",
+      "assets/research/agrisense/page-02.webp",
+      "assets/research/agrisense/page-03.webp",
+      "assets/research/agrisense/page-04.webp",
+      "assets/research/agrisense/page-05.webp",
+      "assets/research/agrisense/page-06.webp",
+      "assets/research/agrisense/page-07.webp",
+      "assets/research/agrisense/page-08.webp"
+    ],
+    "tags": [
+      "Agriculture",
+      "IoT",
+      "Machine Learning",
+      "Advisory System"
+    ]
   },
   {
     "id": "research-smartplate",
     "title": "SmartPlate: AI-Driven Demand Forecasting & Personalized Nutrition for Non-Funded Canteens",
     "short_title": "SmartPlate Research",
-    "authors": ["Tushar Neje"],
+    "authors": [
+      "Tushar Neje"
+    ],
     "conference": "Internal Research Report",
-    "conference_full": "Internal Research Report – VIIT Pune",
+    "conference_full": "Internal research report",
     "year": 2025,
     "status": "report",
     "abstract": "A comprehensive research paper on applying AI-driven demand forecasting and personalized nutrition recommendation systems to improve the operational efficiency and service quality of non-funded institutional canteens.",
     "pdf_url": null,
-    "images": ["assets/research/smartplate/page-01.webp", "assets/research/smartplate/page-02.webp", "assets/research/smartplate/page-03.webp", "assets/research/smartplate/page-04.webp", "assets/research/smartplate/page-05.webp", "assets/research/smartplate/page-06.webp", "assets/research/smartplate/page-07.webp", "assets/research/smartplate/page-08.webp"],
-    "tags": ["AI", "Demand Forecasting", "Nutrition", "Canteen Management", "Machine Learning"]
+    "images": [
+      "assets/research/smartplate/page-01.webp",
+      "assets/research/smartplate/page-02.webp",
+      "assets/research/smartplate/page-03.webp",
+      "assets/research/smartplate/page-04.webp",
+      "assets/research/smartplate/page-05.webp",
+      "assets/research/smartplate/page-06.webp",
+      "assets/research/smartplate/page-07.webp",
+      "assets/research/smartplate/page-08.webp"
+    ],
+    "tags": [
+      "AI",
+      "Demand Forecasting",
+      "Nutrition",
+      "Canteen Management",
+      "Machine Learning"
+    ]
+  },
+  {
+    "id": "research-geometry-material-replenishment",
+    "title": "Geometry-Aware ML-Based Material Replenishment for Additive Manufacturing",
+    "short_title": "Material Replenishment",
+    "authors": [
+      "Tushar Neje"
+    ],
+    "conference": "Publication Pending",
+    "conference_full": "Publication pending",
+    "year": null,
+    "status": "pending",
+    "abstract": "An ML-based system for predicting 3D printing yield, material consumption and dynamic inventory replenishment using part geometry.",
+    "pdf_url": null,
+    "images": [],
+    "tags": [
+      "Machine Learning",
+      "Additive Manufacturing",
+      "Material Replenishment"
+    ]
+  },
+  {
+    "id": "research-acrobatic-spider-robot",
+    "title": "Acrobatic Spider Robot",
+    "short_title": "Acrobatic Spider Robot",
+    "authors": [
+      "Tushar Neje"
+    ],
+    "conference": "Patent in Process",
+    "conference_full": "Patent in process",
+    "year": null,
+    "status": "patent_in_process",
+    "abstract": "An IoT robot prototype for video streaming, location tracking and remote monitoring in hazardous environments. The patent is in process.",
+    "pdf_url": null,
+    "images": [],
+    "tags": [
+      "IoT",
+      "Robotics",
+      "Remote Monitoring"
+    ]
+  },
+  {
+    "id": "research-secure-data-wiping",
+    "title": "Secure Data Wiping System",
+    "short_title": "Secure Data Wiping",
+    "authors": [
+      "Tushar Neje"
+    ],
+    "conference": "Patent in Process",
+    "conference_full": "Patent in process",
+    "year": null,
+    "status": "patent_in_process",
+    "abstract": "A secure data wiping system designed to support safe, verifiable data erasure for IT asset recycling and e-waste management. The patent is in process.",
+    "pdf_url": null,
+    "images": [],
+    "tags": [
+      "Data Security",
+      "Data Erasure",
+      "E-Waste Management"
+    ]
   }
 ]
